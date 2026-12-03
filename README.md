@@ -62,7 +62,7 @@ npm test
 | `websiteURL must be a valid http or https URL` | The SDK validates the URL before calling the API. You passed `about:blank` or a page that redirected to a `chrome-error://` page. Check that navigation succeeded. |
 | `CapMonster Cloud error: KEY_DOES_NOT_EXIST` / `ZERO_BALANCE` | Wrong API key or empty balance. |
 | `reCAPTCHA sitekey not found on the page` | The widget appears only after an action, or the page uses reCAPTCHA v3/Enterprise. Trigger the widget first or use the matching request class. |
-| Site responds `invalid-input-response` | The token expired (about 2 minutes) or was used twice. Submit immediately after injection. |
+| Site responds `invalid-input-response` | The token expired (it is short-lived) or was used twice. Submit immediately after injection. |
 
 ## Get an API key
 
